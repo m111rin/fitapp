@@ -1,0 +1,39 @@
+# Dependencies: restored with "npm ci"
+node_modules/
+
+# Build output: created again by every build
+dist/
+build/
+out/
+.next/
+*.tsbuildinfo
+
+# Secrets: only the template without values is committed
+.env
+.env.*
+!.env.example
+
+# Vercel project link and local build cache
+.vercel/
+
+# Logs, coverage and test screenshots
+logs/
+*.log
+coverage/
+test-results/
+
+# Operating system
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors and local tool settings
+.idea/
+.vscode/
+*.swp
+.claude/settings.local.json
+
+# Private data and archives: the original ZIP contains personal entries
+*.zip
+*.7z
+/import/

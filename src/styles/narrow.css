@@ -1,0 +1,103 @@
+/* Small phones. Has to come last. */
+@media (max-width: 380px) {
+  .dial input {
+    font-size: 35px;
+  }
+}
+@media (max-width: 350px) {
+  :root {
+    --gut: 12px;
+    --gap: 12px;
+    --pad: 14px;
+  }
+  h1 {
+    font-size: 30px;
+  }
+  .tabs {
+    gap: 0;
+  }
+  .tabs button {
+    font-size: 12px;
+  }
+  .days i {
+    width: 31px;
+    height: 31px;
+  }
+  .say {
+    padding: 12px 11px;
+  }
+  .say .what,
+  .sign b {
+    font-size: 18px;
+  }
+  .say .btn {
+    font-size: 15px;
+  }
+  .say .btn.plain {
+    padding: 0;
+    font-size: 14px;
+  }
+  .hud {
+    gap: 6px;
+  }
+  .pill {
+    padding: 0 6px;
+    font-size: 18px;
+  }
+  .goalpill small {
+    display: none;
+  }
+  .cal i {
+    width: 34px;
+    height: 34px;
+  }
+  .stepper {
+    grid-template-columns: 38px minmax(0, 1fr) 38px;
+    padding: 4px;
+  }
+  .stepper input {
+    font-size: 20px;
+  }
+  .dial input {
+    font-size: 32px;
+  }
+  .list > li.current {
+    padding: 10px;
+  }
+  .two {
+    gap: 8px;
+  }
+  .rest .btn {
+    padding: 0 9px 3px;
+  }
+  #idle [data-v="90"] {
+    display: none;
+  }
+  .rest .time {
+    font-size: 32px;
+  }
+  .run-time {
+    font-size: 64px;
+  }
+  .balance {
+    gap: 0;
+  }
+  .arc {
+    width: 136px;
+    height: 126px;
+  }
+  .arc svg {
+    width: 136px;
+    height: 136px;
+  }
+  .arc b {
+    font-size: 32px;
+  }
+  .balance > div > b {
+    font-size: 21px;
+  }
+  .balance .muted,
+  .macro .muted {
+    font-size: 14px;
+  }
+}

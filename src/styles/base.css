@@ -1,0 +1,156 @@
+* {
+  box-sizing: border-box;
+  min-width: 0;
+}
+[hidden] {
+  display: none !important;
+}
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-padding: 80px 0 132px;
+}
+body {
+  margin: 0;
+  /* notch at the side in landscape */
+  padding-inline: env(safe-area-inset-left, 0px) env(safe-area-inset-right, 0px);
+  min-height: 100dvh;
+  background: var(--bg);
+  color: var(--inkb);
+  font: 500 16px/1.45 var(--font);
+  letter-spacing: -0.008em;
+  overflow-x: clip;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-font-smoothing: antialiased;
+}
+h1,
+h2,
+h3,
+p,
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+}
+ul,
+ol {
+  list-style: none;
+}
+h1,
+h2,
+h3 {
+  font-family: var(--head);
+  font-weight: 900;
+  letter-spacing: 0;
+  line-height: 1.15;
+}
+h1 {
+  font-size: 34px;
+}
+h2 {
+  font-size: 25px;
+}
+h3 {
+  font-size: 20px;
+}
+h1,
+h2 {
+  text-wrap: balance;
+}
+b {
+  font-weight: 700;
+}
+button,
+input,
+select {
+  font: inherit;
+  letter-spacing: inherit;
+  color: inherit;
+}
+button {
+  border: 0;
+  padding: 0;
+  background: none;
+  cursor: pointer;
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+button:disabled {
+  cursor: default;
+}
+:focus-visible {
+  outline: 3px solid var(--accg);
+  outline-offset: 2px;
+}
+::placeholder {
+  color: var(--mut);
+  opacity: 0.85;
+  font-weight: 500;
+}
+.icon {
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.icon .o {
+  fill: currentColor;
+  stroke: none;
+}
+.icon .i {
+  fill: var(--in, var(--card));
+  stroke: none;
+}
+.row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.row.top {
+  align-items: flex-start;
+}
+.grow {
+  flex: 1;
+}
+.stack {
+  display: grid;
+  gap: 16px;
+  align-content: start;
+}
+.stack.tight {
+  gap: 6px;
+}
+.muted {
+  color: var(--mut);
+}
+.mutedb {
+  color: var(--mutb);
+}
+.small {
+  font-size: 14px;
+  line-height: 1.4;
+}
+.end {
+  text-align: end;
+}
+.num {
+  font-variant-numeric: tabular-nums;
+}
+.fade,
+.fade * {
+  transition:
+    background-color 0.3s,
+    color 0.3s,
+    border-color 0.3s !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

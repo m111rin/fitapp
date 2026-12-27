@@ -1,0 +1,67 @@
+/* Start values of the theme "Minze". Theme.paint() replaces all colours, so no other file contains fixed ones.
+   Headings: "Tatze", a round version of Fira Sans Black.
+   Copyright 2012-2016 The Mozilla Foundation and Telefonica S.A., SIL Open Font License 1.1 (assets/OFL.txt) */
+@font-face {
+  font-family: Tatze;
+  font-weight: 100 900;
+  font-display: block;
+  src: url("../assets/tatze.woff") format("woff");
+}
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#f4f6f8, #0f1514);
+  --card: light-dark(#fff, #18211f);
+  --ink: light-dark(#101413, #eef5f3);
+  --inkb: var(--ink);
+  --mut: light-dark(#5d6462, #a5aeab);
+  --mutb: var(--mut);
+  --softm: var(--mut);
+  --softi: var(--ink);
+  --pillt: var(--ink);
+  --line: light-dark(#e7e8e8, #2f3836);
+  --lineb: var(--line);
+  --rim: light-dark(#dcdfde, #3a4441);
+  --fill: light-dark(#f2f3f3, #2a3331);
+  --fill2: light-dark(#e2e4e4, #414a48);
+  --pill: light-dark(#fff, #3f4846);
+  --pilr: light-dark(#dcdfde, #616a67);
+  --track: var(--fill2);
+  --acc: light-dark(#118f66, #5fdcb0);
+  --accd: light-dark(#0e694c, #449e7f);
+  --onacc: light-dark(#fff, #0b0d0e);
+  --accg: var(--acc);
+  --acch: light-dark(#4fae90, #9aeccf);
+  --acct: var(--acc);
+  --acctb: var(--acc);
+  --soft: light-dark(#dff1eb, #23423a);
+  --softt: var(--acc);
+  --softtr: light-dark(#c6d9d3, #40605a);
+  --fire: light-dark(#f07f1b, #ffa24a);
+  --fired: light-dark(#c06616, #b87535);
+  --fireh: light-dark(#ffd257, #ffe08a);
+  --firet: light-dark(#a84e06, #ffa24a);
+  --fires: light-dark(#fdf0e4, #3f311f);
+  --firei: var(--ink);
+  --firem: var(--mut);
+  --onfire: light-dark(#0b0d0e, #0b0d0e);
+  --bad: light-dark(#cf2f36, #e57f83);
+  /* notch and status bar, only relevant for the installed app */
+  --safe-top: env(safe-area-inset-top, 0px);
+  --gut: 16px;
+  --gap: 14px;
+  --pad: 18px;
+  --r-xl: 30px;
+  --r-l: 22px;
+  --r-m: 17px;
+  --r-s: 13px;
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --head: Tatze, ui-rounded, system-ui, sans-serif;
+  --font: -apple-system, BlinkMacSystemFont, Inter, "Segoe UI", Roboto, sans-serif;
+}
+@media (min-width: 680px) {
+  :root {
+    --gut: 24px;
+    --gap: 18px;
+    --pad: 20px;
+  }
+}
